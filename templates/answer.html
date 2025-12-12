@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Answer a Question</title>
+<link rel="stylesheet" href="/static/css/style.css">
+
+<style>
+/* PAGE CENTER LAYOUT */
+.page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 110px; /* topbar gap */
+}
+
+/* MAIN CENTER CARD */
+.answer-card {
+    width: 60%;
+    max-width: 850px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #e8e0ff;
+    box-shadow:
+        0 0 20px rgba(124,77,255,0.15),
+        0 20px 40px rgba(124,77,255,0.08);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TITLE */
+.answer-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    background: -webkit-linear-gradient(90deg,#6f4df0,#a47bff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* QUESTION BOX */
+.question-box {
+    background: #faf7ff;
+    border: 2px solid #e1d6ff;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.question-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4b2ec7;
+    margin-bottom: 8px;
+}
+
+.question-body {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* INPUTS */
+.answer-card textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #e1d6ff;
+    background: #faf7ff;
+    margin-top: 10px;
+    resize: vertical;
+}
+
+.answer-card textarea:focus {
+    border-color: #7c4dff;
+    box-shadow: 0 0 10px rgba(124,77,255,0.3);
+}
+
+/* BUTTON */
+.answer-card button {
+    background: linear-gradient(90deg,#7c4dff,#a883ff);
+    border: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.answer-card button:hover {
+    opacity: 0.92;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR (same as homepage) -->
+<header class="topbar">
+    <div class="brand">SENIORS4JUNIORS</div>
+    <div class="search-wrap"><input placeholder="Search posts & Q/A..."></div>
+    <div class="acct">
+        <button class="pill">Login / Signup</button>
+    </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<div class="page-wrapper">
+
+    <div class="answer-card">
+
+        <h2>Answer this Question</h2>
+
+        <!-- QUESTION SHOWN HERE -->
+        <div class="question-box">
+            <div class="question-title">How to prepare for MCA internship coding rounds?</div>
+            <div class="question-body">
+                I'm in 2nd year MCA and want to start preparing for coding interviews.  
+                What topics are important and how many months required?
+            </div>
+        </div>
+
+        <!-- ANSWER FORM -->
+        <form>
+            <label>Your Answer</label>
+            <textarea rows="8" placeholder="Write your answer here..."></textarea>
+
+            <button type="submit">Post Answer</button>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

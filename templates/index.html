@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seniors4Juniors — Home</title>
+
+
+  <!-- Correct Flask static paths -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="icon-bar" aria-label="main nav">
+  <a class="icon-btn" title="Home" href="{{ url_for('home') }}">🏠</a>
+  <a class="icon-btn" title="Ask" href="{{ url_for('ask') }}">❓</a>
+  <a class="icon-btn" title="Answer" href="{{ url_for('answer') }}">✍️</a>
+  <a class="icon-btn" title="Post" href="{{ url_for('post_experience') }}">📢</a>
+  <a class="icon-btn" title="Community" href="{{ url_for('community') }}">💬</a>
+  <a class="icon-btn" title="Jobs" href="{{ url_for('job_trends') }}">📈</a>
+</nav>
+
+
+
+  <!-- Top header -->
+  <header class="topbar">
+    <div class="brand">SENIORS4JUNIORS</div>
+
+    <div class="search-wrap">
+      <input id="search" placeholder="Search posts & Q/A..." />
+    </div>
+
+    <div class="acct">
+      {% if session.get('user_id') %}
+        <button class="pill" onclick="window.location.href='{{ url_for('profile') }}'">
+          {{ session['username'] }}
+        </button>
+        <a href="{{ url_for('logout') }}" class="pill">Logout</a>
+      {% else %}
+        <a href="{{ url_for('login') }}" class="pill">Login / Signup</a>
+      {% endif %}
+    </div>
+  </header>
+
+  <!-- Main layout -->
+  <main class="layout">
+
+    <!-- LEFT -->
+    <aside class="left-col">
+      <section class="hero">
+        <h1>Sharing Experiences, <br/>Sharing Futures</h1>
+        <p class="sub">Ask your doubts — seniors will answer. Safe space for our college.</p>
+
+        <button id="askOpen" class="ask-btn"
+            onclick="window.location.href='{{ url_for('ask') }}'">
+          Ask a Question
+        </button>
+      </section>
+
+      <section class="quote">
+        <div class="q-title">Quote of the day</div>
+        <blockquote id="qText">“Be curious, ask boldly.”</blockquote>
+        <button id="newQuote" class="small">New quote</button>
+      </section>
+    </aside>
+
+    <!-- CENTER SPACER -->
+    <div class="center-spacer"></div>
+
+    <!-- RIGHT POSTS COLUMN -->
+    <section class="right-col">
+
+      <div class="feed-header">
+        <h2>Recent Posts</h2>
+        <small class="muted">Newest from seniors</small>
+      </div>
+
+      <div id="posts">
+        <!-- TEMPORARY EXAMPLE POSTS -->
+        <article class="post card">
+          <div class="meta">
+            <div class="avatar">SJ</div>
+            <div class="who">
+              <div class="name">Sakshi (CSE, 4th)</div>
+              <div class="time muted">2h ago</div>
+            </div>
+          </div>
+          <div class="content">
+            <h3 class="post-title">My Amazon SDE interview — rounds & tips</h3>
+            <p>Round1: coding (2 problems). Round2: system design basics.</p>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

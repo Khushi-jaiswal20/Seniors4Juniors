@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signup | Seniors4Juniors</title>
+<style>
+    body{
+        background:linear-gradient(135deg,#f0e7ff,#f8f3ff,#e8ddff);
+        font-family:"Inter",sans-serif;
+        padding:0;margin:0;
+        display:flex;justify-content:center;align-items:center;
+        height:100vh;
+    }
+
+    .container{
+        width:900px;
+        display:flex;
+        background:white;
+        border-radius:24px;
+        overflow:hidden;
+        box-shadow:0 20px 45px rgba(120,70,255,0.18);
+        border:1px solid #e6d9ff;
+    }
+
+    /* LEFT SIDE */
+    .left{
+        flex:1.2;
+        padding:45px;
+        background:linear-gradient(120deg,#7c4dff,#b28bff);
+        color:white;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+    }
+    .left h1{
+        font-size:36px;
+        margin-bottom:10px;
+        line-height:1.2;
+    }
+    .left p{
+        font-size:16px;
+        opacity:0.9;
+        margin-bottom:25px;
+    }
+
+    /* RIGHT SIDE (FORM) */
+    .right{
+        flex:1;
+        padding:45px;
+    }
+
+    h2{
+        font-size:26px;
+        color:#643dff;
+        margin-bottom:8px;
+    }
+    .sub{
+        color:#777;
+        margin-bottom:25px;
+    }
+
+    input{
+        width:100%;
+        padding:14px;
+        border-radius:12px;
+        margin:10px 0;
+        border:2px solid #e2d6ff;
+        background:#faf7ff;
+        font-size:15px;
+    }
+    input:focus{
+        border-color:#7c4dff;
+        box-shadow:0 0 8px rgba(124,77,255,0.4);
+    }
+
+    button{
+        width:100%;
+        padding:14px;
+        border-radius:12px;
+        border:0;
+        margin-top:15px;
+        font-size:16px;
+        font-weight:600;
+        cursor:pointer;
+        background:linear-gradient(90deg,#7c4dff,#a782ff);
+        color:white;
+        box-shadow:0 8px 22px rgba(124,77,255,0.25);
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <h1>Join the<br>Seniors4Juniors Community</h1>
+        <p>Learn from seniors, ask questions, get guidance and improve your future with shared experiences.</p>
+    </div>
+
+    <div class="right">
+        <h2>Create Account</h2>
+        <div class="sub">Let's get started!</div>
+
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email Address">
+        <input type="password" placeholder="Create Password">
+
+        <button>Signup</button>
+    </div>
+
+</div>
+
+</body>
+</html>

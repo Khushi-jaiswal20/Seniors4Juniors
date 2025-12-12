@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Share Experience</title>
+<link rel="stylesheet" href="/static/css/style.css">
+
+<style>
+/* PURE CENTER FIX — SAME THEME, SAME COLORS */
+
+.page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;   /* CENTER LEFT→RIGHT */
+    padding-top: 110px;        /* Topbar space */
+}
+
+.center-card {
+    width: 60%;
+    max-width: 850px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 
+        0 0 20px rgba(124,77,255,0.15),
+        0 20px 40px rgba(124,77,255,0.08);
+    border: 1px solid #e8e0ff;
+
+    /* SYMMETRY FIX */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.center-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    background: -webkit-linear-gradient(90deg,#6f4df0,#a47bff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* Inputs same theme */
+.center-card input,
+.center-card textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #e1d6ff;
+    background: #faf7ff;
+    margin-top: 10px;
+}
+
+.center-card input:focus,
+.center-card textarea:focus {
+    border-color: #7c4dff;
+    box-shadow: 0 0 10px rgba(124,77,255,0.3);
+}
+
+.center-card button {
+    background: linear-gradient(90deg,#7c4dff,#a883ff);
+    border: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR SAME AS HOME PAGE -->
+<header class="topbar">
+    <div class="brand">SENIORS4JUNIORS</div>
+    <div class="search-wrap"><input placeholder="Search posts & Q/A..."></div>
+    <div class="acct">
+        <button class="pill">Login / Signup</button>
+    </div>
+</header>
+
+<!-- FULL CENTER ALIGN -->
+<div class="page-wrapper">
+
+    <div class="center-card">
+        <h2>Share Your Interview Experience</h2>
+
+        <form>
+            <label>Company / Role</label>
+            <input type="text" placeholder="Eg. Amazon — SDE Intern">
+
+            <label>Experience Details</label>
+            <textarea rows="8" placeholder="Explain rounds, difficulty, tips..."></textarea>
+
+            <label>Tags</label>
+            <input type="text" placeholder="internship, coding, interview">
+
+            <button type="submit">Post Experience</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

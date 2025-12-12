@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login | Seniors4Juniors</title>
+
+<style>
+    body{
+        background:linear-gradient(135deg,#f3eaff,#f7f2ff,#e9ddff);
+        font-family:"Inter",sans-serif;
+        margin:0;padding:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .container{
+        width:850px;
+        display:flex;
+        background:white;
+        border-radius:24px;
+        overflow:hidden;
+        box-shadow:0 20px 45px rgba(120,70,255,0.18);
+        border:1px solid #e6d9ff;
+    }
+
+    /* LEFT SIDE */
+    .left{
+        flex:1.2;
+        background:linear-gradient(120deg,#7c4dff,#b28bff);
+        color:white;
+        padding:45px;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+    }
+
+    .left h1{
+        font-size:36px;
+        margin-bottom:12px;
+        line-height:1.2;
+    }
+
+    .left p{
+        font-size:16px;
+        opacity:0.9;
+        width:90%;
+        margin-bottom:25px;
+    }
+
+    /* RIGHT SIDE: Login Form */
+    .right{
+        flex:1;
+        padding:50px;
+    }
+
+    h2{
+        font-size:28px;
+        color:#643dff;
+        margin:0 0 10px 0;
+    }
+    .sub{
+        color:#888;
+        margin-bottom:25px;
+        font-size:15px;
+    }
+
+    input{
+        width:100%;
+        padding:14px;
+        border-radius:12px;
+        margin:10px 0;
+        font-size:15px;
+        border:2px solid #e2d6ff;
+        background:#faf7ff;
+    }
+
+    input:focus{
+        border-color:#7c4dff;
+        box-shadow:0 0 8px rgba(124,77,255,0.4);
+    }
+
+    button{
+        width:100%;
+        padding:14px;
+        border-radius:12px;
+        border:0;
+        margin-top:15px;
+        font-size:16px;
+        font-weight:600;
+        cursor:pointer;
+        background:linear-gradient(90deg,#7c4dff,#a782ff);
+        color:white;
+        box-shadow:0 8px 22px rgba(124,77,255,0.25);
+    }
+
+    .extra{
+        text-align:center;
+        margin-top:18px;
+        color:#643dff;
+        font-size:14px;
+    }
+    .extra a{
+        text-decoration:none;
+        color:#7c4dff;
+        font-weight:600;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT side -->
+    <div class="left">
+        <h1>Welcome Back</h1>
+        <p>Login to continue your journey, ask questions, answer juniors and grow together.</p>
+    </div>
+
+    <!-- RIGHT side form -->
+    <div class="right">
+        <h2>Log in</h2>
+        <div class="sub">Enter your account details</div>
+
+        <input type="email" placeholder="Email address" required>
+        <input type="password" placeholder="Password" required>
+
+        <button>Login</button>
+
+        <p>Don't have an account? <a href="{{ url_for('signup') }}">Signup</a></p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
